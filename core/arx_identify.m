@@ -1,4 +1,4 @@
-function model = arx_identify(U, Y, na, nb, reg)
+function model = arx_identify(U, Y, na, nb, regg)
 
 
 [p,T] = size(Y);
